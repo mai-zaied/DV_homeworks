@@ -1,0 +1,6 @@
+/home/st72/hw4/classes/transaction.sv
+/home/st72/hw4/design/my_mem.sv
+/home/st72/hw4/pkg/mem_pkg.sv
+/home/st72/hw4/verif/mem_if.sv
+/home/st72/hw4/verif/test.sv
+/home/st72/hw4/verif/top.sv

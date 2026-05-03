@@ -1,0 +1,5 @@
+{"vcs1":{"timestamp_begin":1777834178.946306970, "rt":0.17, "ut":0.09, "st":0.06}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1777834178.517523883}
+{"VCS_COMP_START_TIME": 1777834178.517523883}
+{"VCS_COMP_END_TIME": 1777834179.155917440}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -debug_access+all -kdb -l compile.log -f flist.f"}

@@ -1,0 +1,127 @@
+Command: /home/st72/hw4/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  3 21:54 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'waves.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : End of traversing.
+
+=========== Starting Write Phase ===========
+[350000] GEN: addr=0xd7b9 data_in=0x6c
+[350000] GEN: addr=0x6b6b data_in=0xa1
+[350000] GEN: addr=0x4349 data_in=0xc8
+[350000] GEN: addr=0x7ab4 data_in=0x17
+[350000] GEN: addr=0xd921 data_in=0xdc
+[350000] GEN: addr=0x72da data_in=0x22
+[350000] GEN: addr=0x3f70 data_in=0x65
+[350000] GEN: addr=0x4b5e data_in=0xb5
+[350000] GEN: addr=0x3aa6 data_in=0x62
+[350000] GEN: addr=0x2d29 data_in=0xee
+[350000] GEN: addr=0xe90b data_in=0xf8
+[350000] GEN: addr=0xb2c6 data_in=0x19
+[350000] GEN: addr=0x9b1b data_in=0x57
+[350000] GEN: addr=0x04e4 data_in=0xc5
+[350000] GEN: addr=0xa17d data_in=0x7a
+[350000] GEN: addr=0x9368 data_in=0xe4
+[350000] GEN: addr=0x14ef data_in=0xae
+[350000] GEN: addr=0xb4b9 data_in=0x02
+[350000] GEN: addr=0xc8e8 data_in=0x78
+[350000] GEN: addr=0x13d4 data_in=0xd8
+[450000] DRV WRITE: addr=0xd7b9 data_in=0x6c expected=0x06c
+[650000] DRV WRITE: addr=0x6b6b data_in=0xa1 expected=0x1a1
+[850000] DRV WRITE: addr=0x4349 data_in=0xc8 expected=0x1c8
+[1050000] DRV WRITE: addr=0x7ab4 data_in=0x17 expected=0x017
+[1250000] DRV WRITE: addr=0xd921 data_in=0xdc expected=0x1dc
+[1450000] DRV WRITE: addr=0x72da data_in=0x22 expected=0x022
+[1650000] DRV WRITE: addr=0x3f70 data_in=0x65 expected=0x065
+[1850000] DRV WRITE: addr=0x4b5e data_in=0xb5 expected=0x1b5
+[2050000] DRV WRITE: addr=0x3aa6 data_in=0x62 expected=0x162
+[2250000] DRV WRITE: addr=0x2d29 data_in=0xee expected=0x0ee
+[2450000] DRV WRITE: addr=0xe90b data_in=0xf8 expected=0x1f8
+[2650000] DRV WRITE: addr=0xb2c6 data_in=0x19 expected=0x119
+[2850000] DRV WRITE: addr=0x9b1b data_in=0x57 expected=0x157
+[3050000] DRV WRITE: addr=0x04e4 data_in=0xc5 expected=0x0c5
+[3250000] DRV WRITE: addr=0xa17d data_in=0x7a expected=0x17a
+[3450000] DRV WRITE: addr=0x9368 data_in=0xe4 expected=0x0e4
+[3650000] DRV WRITE: addr=0x14ef data_in=0xae expected=0x1ae
+[3850000] DRV WRITE: addr=0xb4b9 data_in=0x02 expected=0x102
+[4050000] DRV WRITE: addr=0xc8e8 data_in=0x78 expected=0x078
+[4250000] DRV WRITE: addr=0x13d4 data_in=0xd8 expected=0x0d8
+
+=========== Starting Read Phase ============
+[4850000] DRV READ: addr=0xd7b9 data_out=0x06c expected=0x06c
+[5150000] DRV READ: addr=0x6b6b data_out=0x1a1 expected=0x1a1
+[5450000] DRV READ: addr=0x4349 data_out=0x1c8 expected=0x1c8
+[5750000] DRV READ: addr=0x7ab4 data_out=0x017 expected=0x017
+[6050000] DRV READ: addr=0xd921 data_out=0x1dc expected=0x1dc
+[6350000] DRV READ: addr=0x72da data_out=0x022 expected=0x022
+[6650000] DRV READ: addr=0x3f70 data_out=0x065 expected=0x065
+[6950000] DRV READ: addr=0x4b5e data_out=0x1b5 expected=0x1b5
+[7250000] DRV READ: addr=0x3aa6 data_out=0x162 expected=0x162
+[7550000] DRV READ: addr=0x2d29 data_out=0x0ee expected=0x0ee
+[7850000] DRV READ: addr=0xe90b data_out=0x1f8 expected=0x1f8
+[8150000] DRV READ: addr=0xb2c6 data_out=0x119 expected=0x119
+[8450000] DRV READ: addr=0x9b1b data_out=0x157 expected=0x157
+[8750000] DRV READ: addr=0x04e4 data_out=0x0c5 expected=0x0c5
+[9050000] DRV READ: addr=0xa17d data_out=0x17a expected=0x17a
+[9350000] DRV READ: addr=0x9368 data_out=0x0e4 expected=0x0e4
+[9650000] DRV READ: addr=0x14ef data_out=0x1ae expected=0x1ae
+[9950000] DRV READ: addr=0xb4b9 data_out=0x102 expected=0x102
+[10250000] DRV READ: addr=0xc8e8 data_out=0x078 expected=0x078
+[10550000] DRV READ: addr=0x13d4 data_out=0x0d8 expected=0x0d8
+
+=========== Checking Results ===============
+[10850000] PASS:     addr=0xd7b9 | data_out=0x6c
+[10850000] data_out = 6c (parity=0, data=6c)
+[10850000] PASS:     addr=0x6b6b | data_out=0x1a1
+[10850000] data_out = 1a1 (parity=1, data=a1)
+[10850000] PASS:     addr=0x4349 | data_out=0x1c8
+[10850000] data_out = 1c8 (parity=1, data=c8)
+[10850000] PASS:     addr=0x7ab4 | data_out=0x17
+[10850000] data_out = 17 (parity=0, data=17)
+[10850000] PASS:     addr=0xd921 | data_out=0x1dc
+[10850000] data_out = 1dc (parity=1, data=dc)
+[10850000] PASS:     addr=0x72da | data_out=0x22
+[10850000] data_out = 22 (parity=0, data=22)
+[10850000] PASS:     addr=0x3f70 | data_out=0x65
+[10850000] data_out = 65 (parity=0, data=65)
+[10850000] PASS:     addr=0x4b5e | data_out=0x1b5
+[10850000] data_out = 1b5 (parity=1, data=b5)
+[10850000] PASS:     addr=0x3aa6 | data_out=0x162
+[10850000] data_out = 162 (parity=1, data=62)
+[10850000] PASS:     addr=0x2d29 | data_out=0xee
+[10850000] data_out = ee (parity=0, data=ee)
+[10850000] PASS:     addr=0xe90b | data_out=0x1f8
+[10850000] data_out = 1f8 (parity=1, data=f8)
+[10850000] PASS:     addr=0xb2c6 | data_out=0x119
+[10850000] data_out = 119 (parity=1, data=19)
+[10850000] PASS:     addr=0x9b1b | data_out=0x157
+[10850000] data_out = 157 (parity=1, data=57)
+[10850000] PASS:     addr=0x4e4 | data_out=0xc5
+[10850000] data_out = c5 (parity=0, data=c5)
+[10850000] PASS:     addr=0xa17d | data_out=0x17a
+[10850000] data_out = 17a (parity=1, data=7a)
+[10850000] PASS:     addr=0x9368 | data_out=0xe4
+[10850000] data_out = e4 (parity=0, data=e4)
+[10850000] PASS:     addr=0x14ef | data_out=0x1ae
+[10850000] data_out = 1ae (parity=1, data=ae)
+[10850000] PASS:     addr=0xb4b9 | data_out=0x102
+[10850000] data_out = 102 (parity=1, data=2)
+[10850000] PASS:     addr=0xc8e8 | data_out=0x78
+[10850000] data_out = 78 (parity=0, data=78)
+[10850000] PASS:     addr=0x13d4 | data_out=0xd8
+[10850000] data_out = d8 (parity=0, data=d8)
+
+=========== Final Report ===================
+[10850000] Total Errors = 0
+[10850000] ALL TESTS PASSED!
+$finish called from file "./verif/test.sv", line 130.
+$finish at simulation time             10850000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 10850000 ps
+CPU Time:      0.370 seconds;       Data structure size:   0.0Mb
+Sun May  3 21:54:03 2026

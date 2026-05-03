@@ -1,0 +1,108 @@
+simSetSimulator "-vcssv" -exec "/home/st72/HW2/simv" -args
+debImport "-dbdir" "/home/st72/HW2/simv.daidir"
+debLoadSimResult /home/st72/HW2/waves.fsdb
+wvCreateWindow
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+srcHBSelect "my_mem_tb.dut" -win $_nTrace1
+verdiSetActWin -dock widgetDock_<Inst._Tree>
+srcHBSelect "my_mem_tb.dut" -win $_nTrace1
+srcSetScope "my_mem_tb.dut" -delim "." -win $_nTrace1
+srcHBSelect "my_mem_tb.dut" -win $_nTrace1
+verdiSetActWin -dock widgetDock_<Signal_List>
+srcSignalViewSelectAll -curPage
+wvAddSignal -win $_nWave2 "my_mem_tb/dut/mem_array\[0:65535\]"
+wvAddSignal -win $_nWave2 "/my_mem_tb/dut/clk" "/my_mem_tb/dut/write" \
+           "/my_mem_tb/dut/read" "/my_mem_tb/dut/data_in\[7:0\]" \
+           "/my_mem_tb/dut/address\[15:0\]" "/my_mem_tb/dut/data_out\[8:0\]"
+wvSetPosition -win $_nWave2 {("G1" 0)}
+wvSetPosition -win $_nWave2 {("G1" 6)}
+wvSetPosition -win $_nWave2 {("G1" 6)}
+wvUnknownSaveResult -win $_nWave2 -file /home/st72/HW2/unknownSignals.txt
+wvUnknownSaveResult -win $_nWave2 -file /home/st72/HW2/unknownSignals2.txt
+wvUnknownSaveResult -win $_nWave2 -file /home/st72/HW2/unknownSignals3.txt
+wvSetCursor -win $_nWave2 8611.424419 -snap {("G1" 5)}
+wvScrollDown -win $_nWave2 1
+verdiSetActWin -win $_nWave2
+wvScrollDown -win $_nWave2 0
+wvScrollUp -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+verdiSetActWin -dock widgetDock_<Signal_List>
+verdiSetActWin -win $_nWave2
+wvScrollDown -win $_nWave2 0
+srcSignalViewSelect "my_mem_tb.dut.clk"
+verdiSetActWin -dock widgetDock_<Signal_List>
+wvSetPosition -win $_nWave2 {("G1" 2)}
+wvSetPosition -win $_nWave2 {("G1" 1)}
+wvSetPosition -win $_nWave2 {("G1" 0)}
+wvAddSignal -win $_nWave2 "/my_mem_tb/dut/clk"
+wvSetPosition -win $_nWave2 {("G1" 0)}
+wvSetPosition -win $_nWave2 {("G1" 1)}
+verdiSetActWin -win $_nWave2
+wvSelectSignal -win $_nWave2 {( "G1" 1 )} 
+wvCut -win $_nWave2
+wvSetPosition -win $_nWave2 {("G1" 1)}
+wvSetPosition -win $_nWave2 {("G1" 0)}
+wvSelectSignal -win $_nWave2 {( "G1" 1 )} 
+wvSelectSignal -win $_nWave2 {( "G1" 2 )} 
+wvSelectSignal -win $_nWave2 {( "G1" 3 )} 
+wvSelectSignal -win $_nWave2 {( "G1" 4 )} 
+srcSignalViewSelect "my_mem_tb.dut.address\[15:0\]"
+wvSetPosition -win $_nWave2 {("G1" 5)}
+verdiSetActWin -dock widgetDock_<Signal_List>
+wvSetPosition -win $_nWave2 {("G1" 0)}
+verdiSetActWin -win $_nWave2
+wvScrollDown -win $_nWave2 3
+srcSignalViewSelect "my_mem_tb.dut.mem_array\[0:65535\]"
+wvSetPosition -win $_nWave2 {("G2" 0)}
+verdiSetActWin -dock widgetDock_<Signal_List>
+wvSetPosition -win $_nWave2 {("G1" 6)}
+wvAddSignal -win $_nWave2 "my_mem_tb/dut/mem_array\[0:65535\]"
+srcSignalViewSelect "my_mem_tb.dut.data_out\[8:0\]"
+srcSignalViewSelect "my_mem_tb.dut.mem_array\[0:65535\]"
+srcHBSelect "my_mem_tb.unnamed\$\$_0" -win $_nTrace1
+verdiSetActWin -dock widgetDock_<Inst._Tree>
+srcHBSelect "my_mem_tb.unnamed\$\$_0" -win $_nTrace1
+srcSetScope "my_mem_tb.unnamed\$\$_0" -delim "." -win $_nTrace1
+srcHBSelect "my_mem_tb.unnamed\$\$_0" -win $_nTrace1
+srcSignalViewSelect "my_mem_tb.unnamed\$\$_0.i\[31:0\]"
+verdiSetActWin -dock widgetDock_<Signal_List>
+wvSetPosition -win $_nWave2 {("G1" 5)}
+wvSetPosition -win $_nWave2 {("G2" 0)}
+wvSetPosition -win $_nWave2 {("G1" 6)}
+wvAddSignal -win $_nWave2 "my_mem_tb/unnamed\$\$_0/i\[31:0\]"
+verdiSetActWin -win $_nWave2
+wvSelectSignal -win $_nWave2 {( "G1" 5 )} 
+wvSetPosition -win $_nWave2 {("G1" 5)}
+wvSelectSignal -win $_nWave2 {( "G1" 4 5 )} 
+wvSelectGroup -win $_nWave2 {G2}
+wvSelectSignal -win $_nWave2 {( "G1" 5 )} 
+wvSelectSignal -win $_nWave2 {( "G1" 5 )} 
+wvSetPosition -win $_nWave2 {("G1" 3)}
+wvMoveSelected -win $_nWave2
+wvSetPosition -win $_nWave2 {("G1" 3)}
+wvSetPosition -win $_nWave2 {("G1" 4)}
+wvSetCursor -win $_nWave2 6266.064083 -snap {("G1" 6)}
+wvSetCursor -win $_nWave2 4967.504750 -snap {("G2" 0)}
+wvZoomAll -win $_nWave2
+wvZoomAll -win $_nWave2
+srcSignalView -off
+verdiDockWidgetMaximize -dock windowDock_nWave_2
+wvSetCursor -win $_nWave2 77675.138122 -snap {("G2" 0)}
+wvZoomAll -win $_nWave2
+wvZoomAll -win $_nWave2
+wvSetCursor -win $_nWave2 22320.441989 -snap {("G2" 0)}
+wvSelectGroup -win $_nWave2 {G2}
+wvSelectGroup -win $_nWave2 {G2}
+debExit

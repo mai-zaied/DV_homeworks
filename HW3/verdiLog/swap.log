@@ -1,0 +1,42 @@
+version: (200506)
+
+available memory: 64M bytes
+used memory: 163840 bytes [need 160K bytes if disable swap]
+
+used block: 6 [memory(6) file(0)]
+                 [ 8K(4) 64K(2) { total 160K bytes } ]
+overhead: (9538) bytes for (6) blocks [Average: (1589) bytes/block]
+
+write  => 0(times) 0K(bytes) [0K bytes to file]
+read   => 2(times) 16K(bytes) [3K bytes compressed data from file]
+access => 465457(times) 3643M(bytes)
+          [hit ratio: 99.9996%]
+
+time: write(0) read(0)  unit: second
+
+swap file directory: (/home/st72/HW3/verdiLog)
+used swap file number: (3)
+
+
+
+swap file manager:
+arrSize: (256)
+idxCnt: (4)
+closeHead: (1)
+closeTail: (3)
+openCnt: (3)
+fid(3): fd(1073741825) fileName(/home/st72/HW3/simv.daidir/kdb.elab++/work.lib++/adder.sv.tdc)
+	size(1554) lastModTime(1776625141) curModTime(1776625141)
+	mode(rb)	hot(0) cool(2) pos(0)
+fid(2): fd(26) fileName(/home/st72/HW3/verdiLog/_swap_0001#8323328#14582)
+	size(0) lastModTime(0) curModTime(1776625616)
+	mode(w+b)	hot(3) cool(1) pos(0)
+fid(1): fd(1073741824) fileName(/home/st72/HW3/simv.daidir/kdb.elab++/work.lib++/adder_tb.sv.tdc)
+	size(4094) lastModTime(1776625141) curModTime(1776625141)
+	mode(rb)	hot(2) cool(0) pos(0)
+fid(0): fd(0) fileName(NULL)
+	mode(NULL)	hot(0) cool(0) pos(0)
+==================================================
+mySelf(0x1b30f9a0) pre(0x1b3012c0) next((nil))
+version(200506)
+date(Nov 14 2022 02:32:13)
